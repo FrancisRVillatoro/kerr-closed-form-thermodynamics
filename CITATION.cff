@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these programs, please cite them using the metadata below and cite the accompanying article."
+type: software
+title: "Programs for: Closed-form corrections to Kerr black hole thermodynamics in heterotic, scalar Gauss-Bonnet, and dynamical Chern-Simons gravity"
+version: "1.0"
+license: MIT
+authors:
+  - family-names: Villatoro
+    given-names: Francisco R.
+    email: frvillatoro@uma.es
+    affiliation: "Escuela de Ingenierías Industriales, Universidad de Málaga"
+    orcid: "https://orcid.org/0000-0003-4314-6213"
+repository-code: "https://github.com/FrancisRVillatoro/kerr-closed-form-thermodynamics"
+abstract: "Programs that generate the figures and numerical tables of the article and carry out the checks described in the article and in its Supplemental Material."
+keywords:
+  - Kerr black holes
+  - black hole thermodynamics
+  - heterotic string
+  - scalar Gauss-Bonnet gravity
+  - dynamical Chern-Simons gravity
+  - higher-derivative corrections
+  - spectral methods
+  - computer algebra

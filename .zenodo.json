@@ -1,0 +1,24 @@
+{
+  "title": "Programs for: Closed-form corrections to Kerr black hole thermodynamics in heterotic, scalar Gauss-Bonnet, and dynamical Chern-Simons gravity",
+  "upload_type": "software",
+  "version": "1.0",
+  "creators": [
+    {
+      "name": "Villatoro, Francisco R.",
+      "affiliation": "Escuela de Ingenierías Industriales, Universidad de Málaga",
+      "orcid": "0000-0003-4314-6213"
+    }
+  ],
+  "description": "Programs that generate the figures and numerical tables of the article \"Closed-form corrections to Kerr black hole thermodynamics in heterotic, scalar Gauss-Bonnet, and dynamical Chern-Simons gravity\" by Francisco R. Villatoro and carry out the checks described in the article and in its Supplemental Material. They evaluate the closed forms of the energies of the dilaton and axion clouds of the Kerr black hole and the thermodynamic coefficients built from them. They check the integral representation of the first-order scalar fields and the evaluation of the energies with exact algebra, rational enclosures, a slow-rotation expansion and a Ritz discretization. They solve the equations for the corrected metric at arbitrary spin by spectral collocation, analyze the approach to extremality and compare the results with the tabulated values of Rout and Altschul, whose pure-sector entries are included as transcribed inputs. The programs require Python 3 with NumPy, SciPy, SymPy, mpmath, python-flint and Matplotlib.",
+  "license": "mit",
+  "keywords": [
+    "Kerr black holes",
+    "black hole thermodynamics",
+    "heterotic string",
+    "scalar Gauss-Bonnet gravity",
+    "dynamical Chern-Simons gravity",
+    "higher-derivative corrections",
+    "spectral methods",
+    "computer algebra"
+  ]
+}
